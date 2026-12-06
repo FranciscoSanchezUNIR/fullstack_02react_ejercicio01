@@ -1,5 +1,5 @@
 export const genres = function (){
-    return ["Acción", "Drama", "Humor", "Terror"];
+    return ["Acción", "Ciencia-Ficción", "Drama", "Humor", "Terror"];
 };
 
 export const navLink = [
@@ -8,3 +8,12 @@ export const navLink = [
     {label:"Géneros",  link:"#"},
     {label:"Contacto",  link:"#"},
 ];
+
+
+
+export const destacado ={
+    title: "Dune",
+    author: "Frank Herbert",
+    genre: "Ciencia-Ficción",
+    rating: "*****"
+}

@@ -1,0 +1,24 @@
+.sidebar {
+    width: 20%;
+}
+
+.sidebar-content {
+    height: 60%;
+}
+.sidebar-content  a { text-align: left; display: block;  }
+
+.sidebar-destacado{
+    background-color: #ffca9e
+}
+.sidebar-destacado span {
+    display: block;
+}
+
+.sidebar-destacado{
+    height: 30%;
+
+}
+
+.destacado-title{
+    font-weight: bold;
+}
