@@ -6,9 +6,7 @@ const app = () => {
     return (
         <div>
             <Navbar links={navLink} genres={genres()} ></Navbar>
-            
-
-            <Footer></Footer>
+            <Footer year="2026"></Footer>
         </div>
     );
 };

@@ -1,10 +1,10 @@
 import "./footer.css"
 
-const footer = () => {
+const footer = ({year}) => {
     return (
         <footer className="footer">
             <p>
-                © 2026 CineReact · Todos los derechos reservados
+                © {year} CineReact · Todos los derechos reservados
             </p>
         </footer>
     );
