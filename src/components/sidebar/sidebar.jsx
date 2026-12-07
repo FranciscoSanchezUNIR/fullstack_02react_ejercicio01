@@ -18,7 +18,7 @@ const sideBar = ({genres, destacado}) => {
         <span className="sidebar-destacado-title">Destacado:</span>
         <div className="sidebar-destacado">
             <span className="destacado-title">{destacado.title}</span>
-            <span className="destacado-author">{destacado.author}</span>
+            <span className="destacado-author">{destacado.director}</span>
             <span className="destacado-genre">{destacado.genre}</span>
             <span className="destacado-rating">{destacado.rating}</span>
         </div>

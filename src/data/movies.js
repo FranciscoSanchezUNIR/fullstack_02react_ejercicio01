@@ -1,6 +1,20 @@
-export const genres = function (){
-    return ["Acción", "Ciencia-Ficción", "Drama", "Humor", "Terror"];
-};
+export const genres =  function() { return  [
+        "Drama",
+        "Acción",
+        "Crimen",
+        "Ciencia ficción",
+        "Romántica",
+        "Suspense",
+        "Comedia dramática",
+        "Biográfica",
+        "Western",
+        "Bélica",
+        "Animación",
+        "Drama deportivo",
+        "Terror",
+        "Aventura",
+        "Fantasía"
+    ]}
 
 export const navLink = [
     {label:"Inicio",  link:"#"},
@@ -13,7 +27,65 @@ export const navLink = [
 
 export const destacado ={
     title: "Dune",
-    author: "Frank Herbert",
+    director: "David Lynch",
     genre: "Ciencia-Ficción",
     rating: "*****"
 }
+
+export const movieList = [
+    { title: "El Padrino", director: "Francis Ford Coppola", genre: "Drama", year: 1972, rating: "*****" },
+    { title: "El Caballero Oscuro", director: "Christopher Nolan", genre: "Acción", year: 2008, rating: "*****" },
+    { title: "Pulp Fiction", director: "Quentin Tarantino", genre: "Crimen", year: 1994, rating: "*****" },
+    { title: "La Lista de Schindler", director: "Steven Spielberg", genre: "Drama", year: 1993, rating: "*****" },
+    { title: "Forrest Gump", director: "Robert Zemeckis", genre: "Drama", year: 1994, rating: "*****" },
+    { title: "Origen", director: "Christopher Nolan", genre: "Ciencia ficción", year: 2010, rating: "*****" },
+    { title: "Matrix", director: "Lana Wachowski y Lilly Wachowski", genre: "Ciencia ficción", year: 1999, rating: "*****" },
+    { title: "Gladiator", director: "Ridley Scott", genre: "Acción", year: 2000, rating: "****" },
+    { title: "Titanic", director: "James Cameron", genre: "Romántica", year: 1997, rating: "****" },
+    { title: "Avatar", director: "James Cameron", genre: "Ciencia ficción", year: 2009, rating: "****" },
+    { title: "Parásitos", director: "Bong Joon-ho", genre: "Suspense", year: 2019, rating: "*****" },
+    { title: "Joker", director: "Todd Phillips", genre: "Drama", year: 2019, rating: "****" },
+    { title: "Vengadores: Endgame", director: "Anthony y Joe Russo", genre: "Acción", year: 2019, rating: "*****" },
+    { title: "Interestelar", director: "Christopher Nolan", genre: "Ciencia ficción", year: 2014, rating: "*****" },
+    { title: "Whiplash", director: "Damien Chazelle", genre: "Drama", year: 2014, rating: "*****" },
+    { title: "El Silencio de los Corderos", director: "Jonathan Demme", genre: "Suspense", year: 1991, rating: "*****" },
+    { title: "La Milla Verde", director: "Frank Darabont", genre: "Drama", year: 1999, rating: "*****" },
+    { title: "Cadena Perpetua", director: "Frank Darabont", genre: "Drama", year: 1994, rating: "*****" },
+    { title: "La Vida es Bella", director: "Roberto Benigni", genre: "Comedia dramática", year: 1997, rating: "*****" },
+    { title: "El Club de la Lucha", director: "David Fincher", genre: "Drama", year: 1999, rating: "*****" },
+    { title: "Seven", director: "David Fincher", genre: "Suspense", year: 1995, rating: "*****" },
+    { title: "El Lobo de Wall Street", director: "Martin Scorsese", genre: "Biográfica", year: 2013, rating: "****" },
+    { title: "Uno de los Nuestros", director: "Martin Scorsese", genre: "Crimen", year: 1990, rating: "*****" },
+    { title: "Django Desencadenado", director: "Quentin Tarantino", genre: "Western", year: 2012, rating: "****" },
+    { title: "Bastardos sin Gloria", director: "Quentin Tarantino", genre: "Bélica", year: 2009, rating: "*****" },
+    { title: "Toy Story", director: "John Lasseter", genre: "Animación", year: 1995, rating: "****" },
+    { title: "Buscando a Nemo", director: "Andrew Stanton", genre: "Animación", year: 2003, rating: "****" },
+    { title: "Coco", director: "Lee Unkrich", genre: "Animación", year: 2017, rating: "*****" },
+    { title: "Up", director: "Pete Docter", genre: "Animación", year: 2009, rating: "*****" },
+    { title: "El Rey León", director: "Roger Allers", genre: "Animación", year: 1994, rating: "*****" },
+    { title: "Frozen", director: "Chris Buck", genre: "Animación", year: 2013, rating: "***" },
+    { title: "Shrek", director: "Andrew Adamson", genre: "Animación", year: 2001, rating: "****" },
+    { title: "Kung Fu Panda", director: "Mark Osborne", genre: "Animación", year: 2008, rating: "****" },
+    { title: "Mad Max: Furia en la Carretera", director: "George Miller", genre: "Acción", year: 2015, rating: "*****" },
+    { title: "Blade Runner 2049", director: "Denis Villeneuve", genre: "Ciencia ficción", year: 2017, rating: "*****" },
+    { title: "La Llegada", director: "Denis Villeneuve", genre: "Ciencia ficción", year: 2016, rating: "****" },
+    { title: "Duna", director: "Denis Villeneuve", genre: "Ciencia ficción", year: 2021, rating: "*****" },
+    { title: "Top Gun: Maverick", director: "Joseph Kosinski", genre: "Acción", year: 2022, rating: "****" },
+    { title: "Misión Imposible: Fallout", director: "Christopher McQuarrie", genre: "Acción", year: 2018, rating: "****" },
+    { title: "John Wick", director: "Chad Stahelski", genre: "Acción", year: 2014, rating: "****" },
+    { title: "Rocky", director: "John G. Avildsen", genre: "Drama deportivo", year: 1976, rating: "*****" },
+    { title: "Creed", director: "Ryan Coogler", genre: "Drama deportivo", year: 2015, rating: "****" },
+    { title: "El Exorcista", director: "William Friedkin", genre: "Terror", year: 1973, rating: "*****" },
+    { title: "Expediente Warren", director: "James Wan", genre: "Terror", year: 2013, rating: "****" },
+    { title: "Déjame Salir", director: "Jordan Peele", genre: "Terror", year: 2017, rating: "****" },
+    { title: "Un Lugar Tranquilo", director: "John Krasinski", genre: "Terror", year: 2018, rating: "****" },
+    { title: "La Jungla de Cristal", director: "John McTiernan", genre: "Acción", year: 1988, rating: "*****" },
+    { title: "Terminator 2", director: "James Cameron", genre: "Ciencia ficción", year: 1991, rating: "*****" },
+    { title: "Regreso al Futuro", director: "Robert Zemeckis", genre: "Ciencia ficción", year: 1985, rating: "*****" },
+    { title: "Parque Jurásico", director: "Steven Spielberg", genre: "Aventura", year: 1993, rating: "*****" },
+    { title: "Piratas del Caribe: La Maldición de la Perla Negra", director: "Gore Verbinski", genre: "Aventura", year: 2003, rating: "****" },
+    { title: "Harry Potter y la Piedra Filosofal", director: "Chris Columbus", genre: "Fantasía", year: 2001, rating: "****" },
+    { title: "El Señor de los Anillos: La Comunidad del Anillo", director: "Peter Jackson", genre: "Fantasía", year: 2001, rating: "*****" },
+    { title: "El Señor de los Anillos: Las Dos Torres", director: "Peter Jackson", genre: "Fantasía", year: 2002, rating: "*****" },
+    { title: "El Señor de los Anillos: El Retorno del Rey", director: "Peter Jackson", genre: "Fantasía", year: 2003, rating: "*****" }
+];
